@@ -19,4 +19,6 @@
 ### 变更
 
 - 产品运营标准库发布 `go/v0.1.0`：Go 包按 `docs/specification` 实现「反馈」（id、content）与「用户故事」模型及 `Validate` 校验
-- 运营云 provider 的反馈模型改用标准库 `quanttide_operation.Feedback`，移除 provider 内旧的 `title`、`description` 与审计字段模型；lite、cli 待跟进
+- 标准库 TypeScript、Rust、Dart 包同样实现「反馈」「用户故事」模型，并发布 `typescript/v0.1.0`、`rust/v0.1.0`、`dart/v0.1.0`
+- 运营云 provider 的反馈模型改用标准库 `quanttide_operation.Feedback`，移除 provider 内旧的 `title`、`description` 与审计字段模型
+- 运营云 lite、cli、studio 分别引入标准库 v0.1.0（npm、crates 的 `quanttide-operation`，pub 的 `quanttide_operation`），反馈模型对齐 `id`／`content`
