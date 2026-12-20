@@ -22,3 +22,4 @@
 - 标准库 TypeScript、Rust、Dart 包同样实现「反馈」「用户故事」模型，并发布 `typescript/v0.1.0`、`rust/v0.1.0`、`dart/v0.1.0`
 - 运营云 provider 的反馈模型改用标准库 `quanttide_operation.Feedback`，移除 provider 内旧的 `title`、`description` 与审计字段模型
 - 运营云 lite、cli、studio 分别引入标准库 v0.1.0（npm、crates 的 `quanttide-operation`，pub 的 `quanttide_operation`），反馈模型对齐 `id`／`content`
+- 产品运营标准库按 `docs/specification` v0.1.1 为「反馈」「用户故事」增加审计属性（`created_by`、`updated_by`、`created_at`、`updated_at`），发布 `go/v0.1.1`、`typescript/v0.1.1`、`rust/v0.1.1`、`dart/v0.1.1`
