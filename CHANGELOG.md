@@ -15,3 +15,8 @@
 - 初始化产品运营领域仓库，注册 20 个子模块：`apps/qtcloud-operation`、`packages/quanttide-operation-toolkit`、`examples/quanttide-operation-lab`、`data/` 十一项资产（context、journal、profile、intention、insight、roadmap、brochure、report、library、archive、history）、`docs/` 六项文档（tutorial、handbook、specification、gallery、essay、bylaw）
 - 上下文按层级归位：当天日志入 `data/journal/default/`，课堂运营框架入 `data/profile/qtclass/index.md`，阶段规划入 `data/roadmap/intro/index.md`，运营云两端说明入 `apps/qtcloud-operation/src/{lite,studio}/AGENTS.md`；`data/context` 不再承载这五项
 - `data/context` 收入创始人语境迁出的 operation 上下文：量潮课堂产品运营框架、运营云两端分工、阶段规划与当天日志
+
+### 变更
+
+- 产品运营标准库发布 `go/v0.1.0`：Go 包按 `docs/specification` 实现「反馈」（id、content）与「用户故事」模型及 `Validate` 校验
+- 运营云 provider 的反馈模型改用标准库 `quanttide_operation.Feedback`，移除 provider 内旧的 `title`、`description` 与审计字段模型；lite、cli 待跟进
