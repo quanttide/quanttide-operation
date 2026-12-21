@@ -25,4 +25,4 @@
 - 产品运营标准库按 `docs/specification` v0.1.1 为「反馈」「用户故事」增加审计属性（`created_by`、`updated_by`、`created_at`、`updated_at`），发布 `go/v0.1.1`、`typescript/v0.1.1`、`rust/v0.1.1`、`dart/v0.1.1`
 - Python 包按 `docs/specification` v0.1.1 实现「反馈」「用户故事」模型，发布 `python/v0.1.0`（PyPI）
 - 标准库主仓库发布 `v0.1.0`；各语言包版本独立，移除跨语言版本契约
-- 产品运营标准库按 `docs/specification` v0.1.3 新增「用户故事地图」模型，发布 `python/v0.1.2`、`go/v0.1.3`、`rust/v0.1.3`、`typescript/v0.1.3`、`dart/v0.1.3`
+- 产品运营标准库按 `docs/specification` v0.1.3 新增「用户故事地图」模型，发布 `python/v0.1.2`、`go/v0.1.3`、`rust/v0.1.3`、`typescript/v0.1.3`、`dart/v0.1.3`；标准库主仓库发布 `v0.1.3`
